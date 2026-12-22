@@ -12,8 +12,3 @@ I use Arch btw.
 - [GPT4All](https://github.com/nomic-ai/gpt4all)
 - [llama.cpp](https://github.com/ggerganov/llama.cpp)
 - [tumblr-utils](https://github.com/cebtenzzre/tumblr-utils)
-
-
-## Find Me
-
-[cebtenzzre (AT) gmail (DOT) com](mailto:cebtenzzre@gmail.com)
